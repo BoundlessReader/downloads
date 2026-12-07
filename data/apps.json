@@ -1,0 +1,4 @@
+{
+  "reader": { "repo": "BoundlessReader/BoundlessReader", "first_release": "2026-09-29" },
+  "player": { "repo": "BoundlessReader/BoundlessPlayer", "first_release": "2026-11-12" }
+}
